@@ -1,0 +1,174 @@
+html, body, #root, .game-root, .game-canvas {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+.game-root {
+  position: relative;
+  overflow: hidden;
+}
+
+.game-canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  color: white;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+.crosshair {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 24px;
+  opacity: 0.7;
+}
+
+.hand {
+  position: absolute;
+  right: 30px;
+  bottom: 30px;
+  font-size: 42px;
+  transform-origin: bottom right;
+  transition: transform 0.08s ease;
+}
+
+.top-left {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 6px 8px;
+  border-radius: 6px;
+  pointer-events: auto;
+}
+
+.top-right {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 6px 8px;
+  border-radius: 6px;
+  pointer-events: auto;
+}
+
+.seed-input {
+  margin-left: 6px;
+}
+
+.bottom-center.hotbar {
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 6px;
+  background: rgba(0,0,0,0.3);
+  padding: 6px 8px;
+  border-radius: 8px;
+}
+
+.hotbar .slot {
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(255,255,255,0.5);
+  text-align: center;
+  line-height: 36px;
+  border-radius: 4px;
+  opacity: 0.7;
+  position: relative;
+}
+
+.hotbar .slot.selected {
+  border-color: white;
+  opacity: 1;
+}
+
+.inventory-modal {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+}
+
+.inventory-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 56px);
+  gap: 8px;
+  background: rgba(0,0,0,0.65);
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.inv-slot {
+  width: 56px;
+  height: 56px;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.inv-slot .icon, .hotbar .icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 4px;
+  background-size: cover;
+  image-rendering: pixelated;
+}
+
+.hotbar .count { position: absolute; right: 2px; bottom: 0px; font-size: 10px; text-shadow: 0 1px 2px rgba(0,0,0,0.6); }
+
+.inv-slot .count {
+  position: absolute;
+  right: 4px;
+  bottom: 2px;
+  font-size: 12px;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.6);
+}
+
+.hint {
+  margin-top: 10px;
+  text-align: center;
+  color: rgba(255,255,255,0.8);
+}
+
+.chat-box {
+  position: absolute;
+  left: 8px; bottom: 8px;
+  width: 360px;
+  background: rgba(0,0,0,0.55);
+  padding: 8px;
+  border-radius: 8px;
+  pointer-events: auto;
+}
+.chat-log { max-height: 150px; overflow: auto; font-size: 12px; margin-bottom: 6px; }
+.chat-line { margin: 2px 0; }
+.chat-box input { width: 100%; }
+
+.chat-feed {
+  position: absolute;
+  left: 12px; bottom: 52px;
+  width: 360px;
+  background: rgba(0,0,0,0.35);
+  padding: 6px 8px;
+  border-radius: 8px;
+  pointer-events: none;
+  font-size: 12px;
+}
+
+
